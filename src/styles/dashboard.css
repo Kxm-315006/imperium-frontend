@@ -1,0 +1,32 @@
+@layer components {
+  .glass-card {
+    @apply bg-cyber-card border border-cyber-border rounded-xl shadow-lg;
+  }
+
+  .cyber-button {
+    @apply px-4 py-2 bg-cyber-accent text-cyber-bg font-bold rounded-lg hover:opacity-90 transition-all active:scale-95;
+  }
+
+  .cyber-input {
+    @apply bg-cyber-bg border border-cyber-border text-cyber-text px-4 py-2 rounded-lg focus:outline-none focus:border-cyber-accent transition-colors;
+  }
+}
+
+/* Custom scrollbar for the cyber theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(245, 158, 11, 0.2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 158, 11, 0.4);
+}
